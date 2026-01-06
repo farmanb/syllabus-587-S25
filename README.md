@@ -1,4 +1,4 @@
-# Math 490 - 001
+# Math 587 - 001
 ## Spring 2025
 ### Louisiana Tech University
 
