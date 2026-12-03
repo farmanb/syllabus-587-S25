@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<subsection xml:id="projects" label="projects">
+  <title>Projects</title>
+  <introduction>
+    <p>
+      Projects are a significant component of the course, giving students the opportunity to apply their knowledge to formalize and verify mathematical or computational concepts in Lean.
+      These projects will build problem-solving skills, encourage creativity, and allow students to explore the potential of interactive theorem proving.
+      Both the midterm and final projects will be evaluated based on technical accuracy, clarity of exposition, creativity, and teamwork.
+    </p>
+
+    <p component="graduate">
+      These projects provide graduate students the opportunity to develop independent research and leadership skills.
+    </p>
+  </introduction>
+
+  <subsubsection xml:id="midterm_project" label="midterm_project">
+    <title>Midterm Project</title>
+    <p>
+      Students will work in small groups to formalize a specific problem or proof in Lean.
+      The midterm project will focus on a foundational topic, with structured guidance provided to ensure students develop proficiency in key skills.
+    </p>
+
+    <p component="graduate">
+      Graduate students will take responsibility for guiding a group through each stage of the process.
+      This includes helping the team evaluate the provided problems, select one to work on, and translate it into Lean code.
+      Graduate students will organize the development of the proof, ensuring all necessary definitions, lemmas, and arguments are included.
+      They will provide technical guidance, troubleshoot challenges, and ensure that all group members contribute equitably.
+      Additionally, they are responsible for managing milestones and ensuring the submission of a polished, well-documented Lean file.
+    </p>
+  </subsubsection>
+
+  <subsubsection xml:id="final_project_proposal" label="final_project_proposal">
+    <title>Final Project Topic Proposal and Selection</title>
+    <p>
+      Graduate students are responsible for researching and proposing a final project topic, which must involve advanced applications of interactive theorem proving.
+      The proposal should outline a relevant, feasible, and impactful project topic, incorporating instructor feedback to refine ideas.
+    </p>
+  </subsubsection>
+
+  <subsubsection xml:id="final_project" label="final_project">
+    <title>Final Project</title>
+    <p>
+      The final project will allow students to choose from a list of complex problems that align with their interests and demonstrate their mastery of course material.
+      Projects will require students to design and implement creative solutions, formalize their work in Lean, and present their work to the class.
+    </p>
+
+    <p component="graduate">
+      Graduate students will be responsible for assembling a team to execute the project, ensuring collaboration and effective contributions from all members.
+      Team leaders are responsible for ensuring completion of a comprehensive Lean formalization, and a detailed write-up and presentation explaining the problem, approach, and broader implications of the work.
+    </p>
+  </subsubsection>
+</subsection>
