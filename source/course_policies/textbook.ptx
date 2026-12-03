@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="textbook">
+<subsection xml:id="textbook" label="textbook">
   <title>Textbook</title>
 
-  <assemblage>
+  <assemblage xml:id="required_textbook">
     <title>Required Textbook</title>
     <p>
       The required texts for this course are
